@@ -2,17 +2,17 @@
   <img src="LOGO.svg" alt="Logo">
 </p>
 
-# Kosha Nirman
+# Rivetron
 
-**Kosha Nirman** (कोष निर्माण) — "The Creation of Layers" — is a space for building tools, systems, and experiences that empower developers and businesses.
+**Rivetron** is a space for building tools, systems, and experiences that empower developers and businesses — riveted together, built to hold.
 
-We believe in **crafting technology with depth**, where every layer (Kosha) contributes to something meaningful and impactful.
+We believe in **crafting technology with depth**, where every layer is riveted into place, contributing to something meaningful and impactful.
 
 ---
 
 ## ✨ About Us
 
-At Kosha Nirman, we are:
+At Rivetron, we are:
 
 - 🚀 **Exploring** — experimenting with ideas across developer tools, infrastructure, and productivity.
 - 🛠️ **Building** — shipping projects that solve real-world problems.
@@ -44,13 +44,12 @@ We’re just getting started! If you’d like to collaborate or explore ideas wi
 
 ## 📬 Contact
 
-- **Website**: [kosha-nirman.github.io](https://kosha-nirman.github.io)
-- **Email**: [Coming soon](#)
-- **GitHub**: [github.com/Kosha-Nirman](https://github.com/Kosha-Nirman)
+- **Website**: [rivetron.github.io](https://rivetron.github.io)
+- **GitHub**: [github.com/Rivetron](https://github.com/Rivetron)
 
 ---
 
 ## 🌌 Vision
 
 *"Innovation is not in building faster alone, but in building with depth."*
-We aim to create tools and systems that last, grounded in simplicity, clarity, and purpose.
+We aim to create tools and systems that last, grounded in simplicity, clarity, and purpose — riveted together, one layer at a time.

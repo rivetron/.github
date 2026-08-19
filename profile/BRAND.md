@@ -1,28 +1,20 @@
-# Kosha Nirman – Brand Identity
+# Rivetron – Brand Identity
 
-This repository defines the **visual identity** of the **Kosha Nirman** organization.
+This repository defines the **visual identity** of the **Rivetron** organization.
 It includes the official logo, brand colors, and guidelines for usage across projects.
 
 ---
 
 ## 🎨 Brand Palette
 
-Our colors are inspired by **nature, growth, and craft** – blending earthy greens with warm accents of orange and deep red.
+Our colors are inspired by **old electronics and riveted metal** — a dark bronze/umber base with a hot, hand-forged orange accent.
 
-| Color| Hex | Preview |
-|--------------|---------|---------|
-| Forest Green | #13341E | ![#13341E](https://placehold.co/20x20/13341E/13341E.png) |
-| Leaf Green | #4E7145 | ![#4E7145](https://placehold.co/20x20/4E7145/4E7145.png) |
-| Lemon Chiffon | #F6E7A0 | ![#F6E7A0](https://placehold.co/20x20/F6E7A0/F6E7A0.png) |
-| Amber Glow | #EB9C35 | ![#EB9C35](https://placehold.co/20x20/EB9C35/EB9C35.png) |
-| Pale Chestnut | #DDAEAC | ![#DDAEAC](https://placehold.co/20x20/DDAEAC/DDAEAC.png) |
-| True Red | #A61B1B | ![#A61B1B](https://placehold.co/20x20/A61B1B/A61B1B.png) |
-| Blue Sky | #A3C1DA | ![#A3C1DA](https://placehold.co/20x20/A3C1DA/A3C1DA.png) |
-| Galaxy Blue | #1E3A5F | ![#1E3A5F](https://placehold.co/20x20/1E3A5F/1E3A5F.png) |
-| Pink Lavender | #D6A2C1 | ![#D6A2C1](https://placehold.co/20x20/D6A2C1/D6A2C1.png) |
-| Russian Violet | #5B3F8D | ![#5B3F8D](https://placehold.co/20x20/5B3F8D/5B3F8D.png) |
-| Soft White | #F5F5F5 | ![#F5F5F5](https://placehold.co/20x20/F5F5F5/F5F5F5.png) |
-| Charcoal | #1C1C1C | ![#1C1C1C](https://placehold.co/20x20/1C1C1C/1C1C1C.png) |
+| Color | Hex | Role | Preview |
+|-------|-----|------|---------|
+| Base (Ember) | `#341E13` | Primary dark background — logo, hero surfaces | ![#341E13](https://placehold.co/20x20/341E13/341E13.png) |
+| Accent (Ember) | `#CA752B` | Primary accent — logo mark, links, primary CTAs | ![#CA752B](https://placehold.co/20x20/CA752B/CA752B.png) |
+
+UI accents in the website (badges, secondary highlights, card variety) draw from Tailwind's `amber`, `orange`, and `yellow` scales, kept close in hue to the accent above rather than introducing unrelated colors.
 
 ---
 
@@ -34,23 +26,23 @@ Our colors are inspired by **nature, growth, and craft** – blending earthy gre
   <img src="LOGO.svg" alt="Logo">
 </p>
 
-- Uses **sharp-edged leaf geometry**
-- Gradient from **Leaf Green → Amber Glow**
+- Uses **sharp-edged geometry**
+- Base `#341E13` background with the mark in accent `#CA752B`
 - Works on both light and dark backgrounds
 
 ### Variations
 
-- **Monochrome**: Use `#13341E` on light backgrounds or white on dark backgrounds
-- **Icon-only**: The leaf symbol without text, for favicons/app icons
+- **Monochrome**: Use `#341E13` on light backgrounds or white on dark backgrounds
+- **Icon-only**: The mark without text, for favicons/app icons
 
 ---
 
 ## ✨ Usage Guidelines
 
-- Always maintain **clear space** around the logo (at least half the logo’s height).
+- Always maintain **clear space** around the logo (at least half the logo's height).
 - Avoid distorting, rotating, or recoloring the logo outside the palette.
-- Use warmer tones (`#EB9C35`, `#C4501B`) as highlights or accents, not as base UI colors.
-- Dark green (`#13341E`) serves as the **primary background** in branding.
+- Use the accent (`#CA752B`) for highlights, links, and primary actions — not as a full-page background.
+- Dark base (`#341E13`) serves as the **primary background** in branding contexts (logo tile, dark UI sections).
 
 ---
 
@@ -61,11 +53,8 @@ Our colors are inspired by **nature, growth, and craft** – blending earthy gre
 
 ---
 
-## 🌐 Inspiration
+## 🌐 Naming
 
-The name **Kosha Nirman** comes from Sanskrit:
+**Rivetron** is built the way old electronics brands were named — a plain part of vintage hardware (a rivet) fused with the kind of clipped technical suffix (`-tron`) that used to show up on old circuit boards and cathode tubes.
 
-- **Kosha (कोश)** → "layer, sheath, essence"
-- **Nirman (निर्माण)** → "creation, construction, forging"
-
-Together, it represents **forging layers of creation**, a philosophy at the core of our projects.
+We moved away from the org's original Sanskrit name (Kosha Nirman) toward something shorter, easier to type, and no translation required — while keeping the same underlying idea: technology built with depth, one layer riveted into the next.
