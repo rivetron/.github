@@ -45,7 +45,7 @@ We’re just getting started! If you’d like to collaborate or explore ideas wi
 ## 📬 Contact
 
 - **Website**: [rivetron.github.io](https://rivetron.github.io)
-- **GitHub**: [github.com/Rivetron](https://github.com/Rivetron)
+- **GitHub**: [github.com/rivetron](https://github.com/rivetron)
 
 ---
 
