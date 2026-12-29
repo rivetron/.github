@@ -26,7 +26,7 @@ UI accents in the website (badges, secondary highlights, card variety) draw from
   <img src="LOGO.svg" alt="Logo">
 </p>
 
-- Uses **sharp-edged geometry**
+- Two leaves that form an **R**, drawn with straight edges and even round corners
 - Base `#341E13` background with the mark in accent `#CA752B`
 - Works on both light and dark backgrounds
 
