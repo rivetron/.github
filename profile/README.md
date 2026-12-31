@@ -2,9 +2,9 @@
   <img src="LOGO.svg" alt="Logo">
 </p>
 
-# Rivetron
+# rivetron
 
-**Rivetron** is a space for building tools, systems, and experiences that empower developers and businesses — riveted together, built to hold.
+**rivetron** is a space for building tools, systems, and experiences that empower developers and businesses — riveted together, built to hold.
 
 We believe in **crafting technology with depth**, where every layer is riveted into place, contributing to something meaningful and impactful.
 
@@ -12,7 +12,7 @@ We believe in **crafting technology with depth**, where every layer is riveted i
 
 ## ✨ About Us
 
-At Rivetron, we are:
+At rivetron, we are:
 
 - 🚀 **Exploring** — experimenting with ideas across developer tools, infrastructure, and productivity.
 - 🛠️ **Building** — shipping projects that solve real-world problems.

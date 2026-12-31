@@ -1,4 +1,4 @@
-# 👋 Welcome to Rivetron
+# 👋 Welcome to rivetron
 
 We are building innovative software solutions with a focus on reliability, performance, and design.
 
@@ -8,7 +8,7 @@ We are building innovative software solutions with a focus on reliability, perfo
 - Open source contributions and developer-first tools.
 - Research, experiment, and share knowledge.
 
-This repository contains organization-wide defaults and configuration for **Rivetron**.
+This repository contains organization-wide defaults and configuration for **rivetron**.
 
 ## Contents
 
