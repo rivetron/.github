@@ -20,21 +20,9 @@ At rivetron, we are:
 
 ---
 
-## 📂 Projects
-
-Our repositories will include:
-
-- ⚡ **Developer Tools** — utilities, libraries, and frameworks.
-- ☁️ **Systems** — scalable backend & infrastructure solutions.
-- 🎨 **Experiments** — creative ideas, prototypes, and explorations.
-
-Stay tuned as we roll out our first projects soon.
-
----
-
 ## 🤝 Contributing
 
-We’re just getting started! If you’d like to collaborate or explore ideas with us, reach out.
+Everyone is welcome. If you’d like to collaborate or explore ideas with us, reach out.
 
 - Open an issue or discussion on our repos.
 - Share feedback and ideas.
